@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this open dairy food-science dataset, please cite it using the metadata below."
+title: "World Artisan Cheeses (1,094 Varieties) & 600 Melting Recipes: Dairy Biochemistry, Lactose Tiers & Culinary Thermodynamics"
+version: "2.0.0"
+date-released: "2026-12-07"
+license: "CC-BY-4.0"
+url: "https://cheesemasterguide.com/all-cheeses/"
+repository-code: "https://www.kaggle.com/datasets/cheesemasterguide/world-artisan-cheeses-and-600-melting-recipes"
+doi: "10.5281/zenodo.24579899"
+authors:
+  - name: "Cheese Master Guide Research Team"
+    website: "https://cheesemasterguide.com/"
+keywords:
+  - artisan-cheese
+  - food-science
+  - dairy-biochemistry
+  - lactose-free-cheese
+  - cheese-melting-thermodynamics
+  - culinary-recipes
+  - open-dataset
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24579899"
+    description: "CERN Zenodo Open Data Archive"
+  - type: doi
+    value: "10.6084/m9.figshare.35187124"
+    description: "Figshare 600 Melting Recipes & Thermodynamics Dataset"
+  - type: url
+    value: "https://www.kaggle.com/datasets/cheesemasterguide/world-artisan-cheeses-and-600-melting-recipes"
+    description: "Kaggle Open Dataset Mirror"
